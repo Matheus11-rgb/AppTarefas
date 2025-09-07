@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Savate:ital,wght@0,200..900;1,200..900&display=swap');
+
+main{
+  display: flex;
+  justify-content: space-between;
+      padding: 5%;
+      gap: 75px;
+}
+
+.secao{
+    display: flex;
+    justify-content: space-between;
+    font-family: "Savate", sans-serif;
+}
+  .form-container {
+      background-color: white;
+      padding: 100px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+      width: 100%;
+      border: inset thin black;
+      max-width: 400px;
+    }
+
+    .form-container h2 {
+      text-align: center;
+      color: #4b3f91;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      color: #333;
+      font-weight: 500;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 12px 15px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 12px;
+      background-color: #f9f9ff;
+      transition: border 0.3s;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      border-color: #7a5de8;
+      outline: none;
+    }
+
+    
+    .botao_apagar {
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(90deg, #f7592a, #eb1313);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      cursor: pointer;
+      animation: MovaSe 5s
+    }
+
+    .botao_adicionar {
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(90deg, #6a5acd, #836fff);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      cursor: pointer;
+      animation: MovaSe 5s
+    }
+
+    
+    .botao_apagar:hover {
+      background: linear-gradient(90deg, #f50000, #ff3030);
+    }
+
+    .botao_adicionar:hover {
+      background: linear-gradient(90deg, #26199e, #4b33e7);
+    }
+
+
+  .Lousa{
+    border: inset thin black;
+    width: 100%;
+    padding: 30px;
+    font-family: "Savate", sans-serif;
+    height: auto;
+    font-size: 22px;
+    text-align: center;
+    border-radius: 20px;
+    max-width: 600px;
+    background-color: rgba(255, 255, 255, 0.7);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  }
+
+  .Lousa_items{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+
+
+@media (max-width: 1200px) {
+  main{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+ .Lousa_items{
+  display: flex;
+  justify-content: center;
+ } 
+}

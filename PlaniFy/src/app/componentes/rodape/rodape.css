@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+@keyframes fadeIn {
+    from {
+        opacity: 0.5;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+.bannerRodape {
+    width: 100%;
+    border: inset thin black;
+    height: 300px;
+    background: linear-gradient(90deg, #A6A6FB, #715cf1);
+    padding: 10% 20% 0% 0%;
+}
+
+.banner__nomeApp {
+    color: white;
+    font-family: "Oswald", sans-serif;
+    font-weight: bold;
+    font-size: 90px;
+    text-shadow: 0 0 10px black;
+    letter-spacing: 2px;
+    font-weight: 900;
+
+}
+
+.banner__navegacao {
+    margin: auto;
+    display: flex;
+    color: white;
+    font-family: "Oswald", sans-serif;
+    font-size: 40px;
+    letter-spacing: 2px;
+    font-weight: 900;
+    justify-content: center;
+    gap: 80px;
+    text-align: center;
+}
+
+.navegacao__abas__link {
+    text-decoration: none;
+    color: white;
+    letter-spacing: 2px;
+    font-weight: 900;
+    text-shadow: 0 0 10px black;
+}
+
+.sub {
+    text-shadow: 0 0 10px black;
+    text-align: center;
+    color: white;
+    font-weight: 500;
+    font-size: large;
+}
+
+.navegacao__abas__link:hover {
+    text-decoration: underline;
+    padding: auto;
+    animation: fadeIn 5s;
+}
+
+@media (max-width: 1200px) {
+    .bannerRodape {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        height: auto;
+        width: auto;
+        padding: 12px;
+    }
+
+    .banner__nomeApp {
+        font-size: 25px;
+    }
+
+    .banner__navegacao {
+        font-size: 15px;
+        gap: 40px;
+    }
+
+    .navegacao__abas__link {
+        font-size: 15px;
+        width: auto;
+        height: auto;
+    }
+
+    .navegacao__abas__link:hover {
+        text-decoration: underline;
+        padding: auto;
+        animation: fadeIn 5s;
+    }
+
+    .sub{
+        text-align: center;
+        padding: 20px 10px 0px 10px;
+    }
+}

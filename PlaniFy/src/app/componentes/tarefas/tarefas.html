@@ -1,0 +1,24 @@
+<main>
+  <section class="secao">
+    <div class="form-container">
+      <h2>Crie uma nova tarefa !</h2>
+      <form>
+        <label for="nome">Nome da tarefa:</label>
+        <input type="text" id="nome" placeholder="Digite o nome da tarefa">
+
+        <label for="email">Data de Entrega:</label>
+        <input type="date" id="date" >
+
+        <label for="mensagem">Descreva sua Tarefa:</label>
+        <textarea id="desc" placeholder="O que precisa fazer..."></textarea>
+
+        <button (click)="criarTarefas($event)" class="botao_adicionar">Adicionar nova tarefa!!</button> <br><br>
+        <button (click)="apagarTarefas($event)" class="botao_apagar" >Apague todas as tarefas</button>
+      </form>
+    </div>
+  </section>
+  <section class="Lousa">
+    <h1 style="text-align: center;"> Minhas Tarefas </h1>
+      <div id="listagemDeTarefas" class="Lousa_items"></div>    
+  </section>
+</main>

@@ -1,0 +1,60 @@
+@keyframes MovaSe {
+    0% {
+        background-position: 0% 0%;
+    }
+
+    50% {
+        background-position: 50% 50%;
+    }
+
+    100% {
+        background-position: 0% 0%;
+    }
+}
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    border: inset thin black;
+    background-image: url("../public/wallpaper.png");
+    background-size: cover;
+    animation: MovaSe 5s infinite alternate linear;
+}
+
+
+  .item_tarefa{
+    margin-top: 12px;
+    padding: 10px;
+    background: linear-gradient(90deg, #1600da, #715cf1);
+    border: inset solid black;
+    border-radius: 10px;
+    width: 200px;
+    height: auto;
+  }
+
+  .item_tarefa:hover{
+    background: linear-gradient(90deg, #1904cf, #3f22f8);
+  }
+
+  .tarefa_titulo{
+    color: white;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+  }
+
+  .tarefa_descricao{
+    color: wheat;
+  }
+
+  .tarefa_data{
+    color: whitesmoke;
+  }
+
+@media (max-width: 1200px) {
+
+}
